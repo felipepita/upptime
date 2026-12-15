@@ -76,11 +76,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/ccih.med.br.ico",
     "slug": "ccih",
     "status": "down",
-    "uptime": "92.63%",
+    "uptime": "92.62%",
     "uptimeDay": "73.25%",
     "uptimeWeek": "18.32%",
     "uptimeMonth": "13.61%",
-    "uptimeYear": "89.09%",
+    "uptimeYear": "89.07%",
     "time": 114,
     "timeDay": 223,
     "timeWeek": 110,
@@ -131,7 +131,7 @@
       "2026-12-10": 1440,
       "2026-12-09": 1110,
       "2026-12-14": 1380,
-      "2026-12-15": 1
+      "2026-12-15": 82
     }
   },
   {
@@ -251,14 +251,14 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "72.67%",
+    "uptimeYear": "72.65%",
     "time": 1772,
     "timeDay": 68,
     "timeWeek": 49,
     "timeMonth": 54,
     "timeYear": 455,
     "dailyMinutesDown": {
-      "2026-12-15": 996,
+      "2026-12-15": 1077,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
